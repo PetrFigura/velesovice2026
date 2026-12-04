@@ -37,6 +37,17 @@ body {
     -webkit-text-size-adjust: 100%;
 }
 
+h1, h2, h3,
+.lead,
+.hero__claim,
+.skupina__popis {
+    text-wrap: balance;          /* řádky nadpisů a perexů se rozloží rovnoměrně */
+}
+
+p, li, figcaption {
+    text-wrap: pretty;           /* nenechá na konci odstavce osamocené slovo */
+}
+
 .wrap {
     max-width: var(--wrap);
     margin: 0 auto;
