@@ -252,7 +252,6 @@ a:hover { color: var(--blue-900); }
 .section--soft { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
 .section__head { max-width: 68ch; margin-bottom: 36px; }
-.section__head--siroky { max-width: none; }   /* nadpis smí využít celou šířku, perex drží vlastní max-width */
 
 .eyebrow {
     display: block;
